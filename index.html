@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DSA Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Data Structure Visualizer</h1>
+
+<div class="container">
+
+    <!-- STACK -->
+    <div class="card">
+        <h2>Stack</h2>
+        <input id="stackInput" type="text" placeholder="Enter value">
+        <button onclick="pushStack()">Push</button>
+        <button onclick="popStack()">Pop</button>
+        <div id="stackDisplay" class="display"></div>
+    </div>
+
+    <!-- QUEUE -->
+    <div class="card">
+        <h2>Queue</h2>
+        <input id="queueInput" type="text" placeholder="Enter value">
+        <button onclick="enqueue()">Enqueue</button>
+        <button onclick="dequeue()">Dequeue</button>
+        <div id="queueDisplay" class="display"></div>
+    </div>
+
+    <!-- BST -->
+    <div class="card">
+        <h2>Binary Search Tree</h2>
+        <input id="bstInput" type="number" placeholder="Enter number">
+        <button onclick="insertBST()">Insert</button>
+        <button onclick="traverseBST()">Inorder</button>
+        <div id="bstDisplay" class="display"></div>
+    </div>
+
+    <!-- GRAPH -->
+    <div class="card">
+        <h2>Graph (Adjacency List)</h2>
+        <input id="nodeA" type="text" placeholder="Node A">
+        <input id="nodeB" type="text" placeholder="Node B">
+        <button onclick="addEdge()">Add Edge</button>
+        <button onclick="bfs()">BFS</button>
+        <div id="graphDisplay" class="display"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
